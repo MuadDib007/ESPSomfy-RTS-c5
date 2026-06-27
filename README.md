@@ -1,9 +1,9 @@
 # ESPSomfy-RTS <image src="https://user-images.githubusercontent.com/47839015/218898940-3541b360-5c49-4e38-a918-392cd0408b76.png" align="right" style="width:177px;display:inline-block;float:right"></image>
 
-> **⚠️ Fork Notice:** This repository is a fork of the original [ESPSomfy-RTS](https://github.com/rstrouse/ESPSomfy-RTS) project, specifically adapted for the **ESP32-C6** (tested on Seeed Studio XIAO ESP32C6).
+> **⚠️ Fork Notice:** This repository is a fork of the original [ESPSomfy-RTS](https://github.com/rstrouse/ESPSomfy-RTS) project, specifically adapted for the **ESP32-C5** (tested on ESPC5-12F).
 >
 > **Changes:**
-> *   **Ethernet Support Removed:** The code has been streamlined for the C6, removing Ethernet capabilities.
+> *   **Ethernet Support Removed:** The code has been streamlined for the C5, removing Ethernet capabilities.
 > *   **GitOTA Removed:** Automatic firmware updates from the original repository are disabled. You can still perform OTA updates manually with your own binaries.
 > *   **Internal Improvements:** Upgraded to ArduinoJson v7 and refactored networking code.
 > *   **SSDP Conditional Compilation:** SSDP can be enabled/disabled via build flags.
