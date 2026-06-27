@@ -1,5 +1,4 @@
-# ESPSomfy-RTS <image src="https://user-images.githubusercontent.com/47839015/218898940-3541b360-5c49-4e38-a918-392cd0408b76.png" align="right" style="width:177px;display:inline-block;float:right"></image>
-
+# ESPSomfy-RTS <image src="[https://github.com/MuadDib007/ESPSomfy-RTS-c5/blob/main/data/icon.png?raw=true]" align="right" style="width:177px;display:inline-block;float:right"></image>
 > **⚠️ Fork Notice:** This repository is a fork of the original [ESPSomfy-RTS](https://github.com/rstrouse/ESPSomfy-RTS) project, specifically adapted for the **ESP32-C5** (tested on ESPC5-12F).
 >
 > **Changes:**
@@ -9,6 +8,7 @@
 > *   **SSDP Conditional Compilation:** SSDP can be enabled/disabled via build flags.
 > *   **Custom Partitioning:** Includes a custom partition scheme optimized for the ESP32-C6's flash size while maintaining OTA capability.
 > *   **PlatformIO Conversion:** The project has been converted from an Arduino IDE project to a PlatformIO one.
+> *   **GPIO Conversion:** The pinout has been changed to my personal preferences.
 
 A controller for Somfy RTS blinds and shades that supports up to 32 individual shades and 16 groups over 433MHz RTx protocols.  If you have IO Home Control motors this project is not for you but you can use the IO Remote protocol to connect the ESPSomfy RTS device to a disected remote.  Look in the [Wiki](https://github.com/rstrouse/ESPSomfy-RTS/wiki/Controlling-Motors-with-GPIO) for options and verify whether the solution is workable for you.
 
